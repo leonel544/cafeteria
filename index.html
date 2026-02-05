@@ -3,10 +3,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/styles.css">
-    <title>cafeteria</title>
+    <title>Cafetería Leone | Specialty Coffee</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cafe-oscuro: #2c1b12;
+            --crema: #fdfaf5;
+            --dorado: #d4a373;
+            --texto: #4a4a4a;
+        }
+
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            margin: 0; 
+            background: var(--crema); 
+            color: var(--texto);
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        header { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1350&q=80'); 
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        h1 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 3.5rem; 
+            margin-bottom: 10px; 
+        }
+
+        .btn { 
+            background: var(--dorado); 
+            color: white; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background: #b0855b; transform: scale(1.05); }
+
+        /* Menú */
+        .menu-container { padding: 80px 20px; max-width: 800px; margin: auto; }
+        
+        h2 { 
+            font-family: 'Playfair Display', serif; 
+            text-align: center; 
+            font-size: 2.5rem;
+            color: var(--cafe-oscuro);
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px dotted #ccc;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+        }
+
+        .price { font-weight: 600; color: var(--dorado); }
+
+        /* Footer */
+        footer { background: var(--cafe-oscuro); color: white; padding: 40px 20px; text-align: center; }
+        
+        .social-link { color: var(--dorado); text-decoration: none; font-weight: bold; }
+    </style>
 </head>
 <body>
-    <h1>holaaaaa</h1>
+
+    <header>
+        <h1>Cafetería Leone</h1>
+        <p>Granos de origen, tostados con paciencia.</p>
+        <br>
+        <a href="https://wa.me/tunumerodecelu" class="btn">Pedir por WhatsApp</a>
+    </header>
+
+    <section class="menu-container">
+        <h2>Nuestra Carta</h2>
+        
+        <div class="menu-item">
+            <span>Flat White (Doble shot de espresso)</span>
+            <span class="price">$2.800</span>
+        </div>
+
+        <div class="menu-item">
+            <span>Cold Brew (12hs de extracción)</span>
+            <span class="price">$3.100</span>
+        </div>
+
+        <div class="menu-item">
+            <span>Avocado Toast (Pan de masa madre)</span>
+            <span class="price">$5.500</span>
+        </div>
+
+        <div class="menu-item">
+            <span>Croissant de Almendras</span>
+            <span class="price">$2.400</span>
+        </div>
+    </section>
+
+    <footer>
+        <p>📍 Av. de Mayo 123, Buenos Aires</p>
+        <p>Seguinos en <a href="#" class="social-link">Instagram</a></p>
+        <p style="font-size: 0.7rem; opacity: 0.5; margin-top: 20px;">© 2026 Cafetería Leone - Creado con ❤️ y Git Bash</p>
+    </footer>
+
 </body>
 </html>
